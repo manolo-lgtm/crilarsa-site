@@ -10,7 +10,7 @@ Sitio estático y público de Crilarsa C.A. (minerales industriales, Guayaquil).
   - 54 páginas traducidas (`en-`, `pt-`, `fr-`, `ru-`, `uk-`, `zh-`).
   - `sitemap.xml` y `robots.txt`.
 - **Traducciones:** `_build/i18n/es-keys.json` y un archivo `xx.txt` por idioma, con una línea por clave en el mismo orden. Las claves nuevas siempre se agregan al final. El script genera `i18n/xx.json`.
-- **Cotización:** el carrito se guarda en `localStorage` (`crilarsa-pedido`, solo productos y cantidades). Se envía abriendo WhatsApp (wa.me/593985211202) o un correo a finanzas@crilarsa.com. El sitio no recibe ni guarda datos de clientes.
+- **Cotización:** el carrito se guarda en `localStorage` (`crilarsa-pedido`, solo productos y cantidades). Se envía abriendo WhatsApp (wa.me/593978608444) o un correo a finanzas@crilarsa.com. El sitio no recibe ni guarda datos de clientes.
 
 ## Compilación (Windows PowerShell 5.1; los scripts se guardan en UTF-8 con BOM)
 ```
