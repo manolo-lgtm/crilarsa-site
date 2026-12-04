@@ -9,7 +9,7 @@ const { spawn, spawnSync } = require('child_process');
 const ROOT = path.resolve(__dirname, '..');
 const MUTANTES = [
   { nombre: 'Calculadora redondea hacia abajo', archivos: ['carbonato-de-calcio.html', 'hidroxido-de-calcio.html'], de: 'Math.ceil(kgReq/p.w)', a: 'Math.floor(kgReq/p.w)', prueba: 'E —' },
-  { nombre: 'Número de WhatsApp equivocado', archivos: '*.html', de: '593985211202', a: '593000000000', prueba: 'A —' },
+  { nombre: 'Número de WhatsApp equivocado', archivos: '*.html', de: '593978608444', a: '593000000000', prueba: 'A —' },
   { nombre: 'Sin validación de cantidad', archivos: ['carbonato-de-calcio.html'], de: "if(!(q>=1)||String(raw).indexOf('.')>-1||q>100000)", a: 'if(false)', prueba: 'E —' },
   { nombre: 'Guía no recomienda productos', archivos: ['index.html'], de: 'N[n].indexOf(li.dataset.p)>-1', a: 'false', prueba: 'C —' },
   { nombre: 'Peso del saco de Cal Forte incorrecto', archivos: ['hidroxido-de-calcio.html'], de: "calforte:{w:25,", a: "calforte:{w:20,", prueba: 'B —' },

@@ -3,7 +3,7 @@
 const { test, expect } = require('@playwright/test');
 const AxeBuilder = require('@axe-core/playwright').default;
 
-const WA = 'wa.me/593985211202';
+const WA = 'wa.me/593978608444';
 const errors = [];
 
 test.beforeEach(async ({ page }) => {
